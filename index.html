@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10100f">
+<title>Alex Morgan | Personal Portfolio</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ background:#10100f;color:#f2eadc;
+ font-family:Arial,sans-serif;line-height:1.7
+}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:1100px;margin:auto}
+header{
+ padding:20px 0;border-bottom:1px solid #333;
+ position:absolute;top:0;width:100%;z-index:5
+}
+nav{display:flex;justify-content:space-between;align-items:center}
+.logo{font:24px Georgia;color:#c9a96e;letter-spacing:2px}
+.menu{display:flex;gap:22px;font-size:12px}
+.menu a:hover{color:#c9a96e}
+.hero{
+ min-height:720px;display:flex;align-items:center;
+ background:linear-gradient(90deg,#10100f 5%,#10100fdd 50%,#10100f40),
+ url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=1500') center/cover;
+}
+.hero-content{padding-top:100px;max-width:600px}
+.gold{color:#c9a96e}
+.tag{letter-spacing:4px;font-size:11px;color:#c9a96e}
+h1{font:clamp(48px,8vw,82px)/1.1 Georgia;margin:20px 0}
+h1 span{color:#c9a96e;font-style:italic}
+p{color:#c1b9ad}
+.btn{
+ display:inline-block;padding:13px 23px;
+ border:1px solid #c9a96e;color:#c9a96e;
+ margin:25px 10px 0 0;font-size:12px;
+ letter-spacing:1px
+}
+.btn.primary{background:#c9a96e;color:#10100f}
+section{padding:90px 0}
+h2{font:44px Georgia;margin:15px 0 25px}
+.about{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:50px;align-items:center
+}
+.about img{width:100%;height:420px;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#1b1b19;padding:30px;border:1px solid #333}
+.card h3{color:#c9a96e;font:24px Georgia;margin-bottom:10px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery img{width:100%;height:300px;object-fit:cover}
+.contact{text-align:center;background:#191917}
+footer{padding:25px 0;text-align:center;border-top:1px solid #333}
+@media(max-width:650px){
+ .menu{gap:10px;font-size:10px}
+ .logo{font-size:17px}
+ .hero{min-height:650px}
+ .about{grid-template-columns:1fr}
+ .cards{grid-template-columns:1fr}
+ .gallery{grid-template-columns:1fr 1fr}
+ .gallery img{height:220px}
+ h2{font-size:36px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">ALEX MORGAN</div>
+<div class="menu">
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#gallery">GALLERY</a>
+<a href="#contact">CONTACT</a>
+</div>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container hero-content">
+<div class="tag">PERSONAL PORTFOLIO</div>
+<h1>Grace in every<br><span>detail.</span></h1>
+<p>A thoughtful introduction to my world, personality and interests. Confidence, elegance and meaningful connections.</p>
+<a class="btn primary" href="#contact">CONTACT ME</a>
+<a class="btn" href="#about">DISCOVER MORE</a>
+</div>
+</section>
+
+<section id="about">
+<div class="container about">
+<div>
+<div class="tag">ABOUT ME</div>
+<h2>Elegance is a way of being.</h2>
+<p>Hello, I'm Alex. I value kindness, thoughtful conversation, culture, travel and the little details that make life memorable.</p>
+<a class="btn" href="#contact">GET IN TOUCH</a>
+</div>
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=900" alt="Portrait">
+</div>
+</section>
+
+<section id="profile">
+<div class="container">
+<div class="tag">PERSONAL DETAILS</div>
+<h2>My Profile</h2>
+<div class="cards">
+<div class="card">
+<h3>Languages</h3>
+<p>English · Add your languages</p>
+</div>
+<div class="card">
+<h3>Interests</h3>
+<p>Art, travel, music and culture.</p>
+</div>
+<div class="card">
+<h3>Personality</h3>
+<p>Warm, confident and respectful.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="container">
+<div class="tag">MY PHOTOGRAPHS</div>
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700" alt="Portrait 1">
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=700" alt="Portrait 2">
+<img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700" alt="Portrait 3">
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+<div class="tag">CONTACT</div>
+<h2>Let's Connect</h2>
+<p>For professional enquiries, please get in touch by email.</p>
+<a class="btn primary" href="mailto:hello@example.com">SEND AN EMAIL</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container">
+<p>© <span id="year"></span> Alex Morgan. All rights reserved.</p>
+<p>Privacy · Respect · Professionalism</p>
+</div>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
+
+</body>
+</html>
